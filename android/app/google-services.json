@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552498544771",
+    "project_id": "resume-builder-a639b",
+    "storage_bucket": "resume-builder-a639b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552498544771:android:6ddfd301427620ce3f1bb6",
+        "android_client_info": {
+          "package_name": "com.example.resume_builder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQyiJav8H4yA4UyXH8d-b9sFeDgVg3TJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
